@@ -1,0 +1,386 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#180b12">
+<title>Forever Yours ❤️</title>
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+:root{
+--gold:#e8c58d;
+--cream:#fff0dc;
+--wine:#6f1837;
+--dark:#180b12;
+}
+body{
+background:var(--dark);
+color:var(--cream);
+font-family:Georgia,serif;
+overflow-x:hidden;
+}
+button{font-family:inherit;cursor:pointer}
+section{
+min-height:100vh;
+padding:75px 22px;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+text-align:center;
+}
+#opening{
+background:radial-gradient(ellipse,#542035,#180b12 75%);
+}
+.eyebrow{
+color:var(--gold);
+letter-spacing:5px;
+font-size:11px;
+margin-bottom:25px;
+}
+h1{
+font-size:clamp(40px,10vw,76px);
+font-weight:normal;
+font-style:italic;
+color:var(--gold);
+margin-bottom:22px;
+}
+h2{
+font-size:clamp(30px,7vw,48px);
+font-weight:normal;
+font-style:italic;
+color:var(--gold);
+margin-bottom:25px;
+}
+p{
+line-height:1.9;
+max-width:550px;
+color:#e5cfc7;
+font-size:16px;
+}
+.gold-btn{
+border:1px solid var(--gold);
+background:linear-gradient(135deg,#9a4b50,#5b1730);
+color:white;
+padding:15px 30px;
+border-radius:40px;
+margin-top:30px;
+letter-spacing:1px;
+font-size:14px;
+transition:.3s;
+}
+.gold-btn:active{transform:scale(.94)}
+.gold-btn:hover{box-shadow:0 0 25px #bd825a66}
+.rose{
+font-size:65px;
+margin-bottom:20px;
+animation:float 3s infinite ease-in-out;
+}
+@keyframes float{
+50%{transform:translateY(-12px)}
+}
+.hidden{display:none!important}
+.heart{
+color:#e88b9c;
+font-size:30px;
+margin:20px;
+animation:pulse 1.5s infinite;
+}
+@keyframes pulse{
+50%{transform:scale(1.3)}
+}
+#question{background:linear-gradient(#27101d,#160b12)}
+.buttons{
+display:flex;
+gap:15px;
+flex-wrap:wrap;
+justify-content:center;
+}
+#noBtn{background:#35232b;border-color:#a88b91}
+#story{background:linear-gradient(#190d14,#351323)}
+.timeline{
+border-left:1px solid var(--gold);
+padding:10px 0 10px 25px;
+text-align:left;
+max-width:500px;
+margin-top:30px;
+}
+.timeline div{
+margin-bottom:35px;
+}
+.timeline h3{color:var(--gold);margin-bottom:8px}
+#gallery{background:#1c0c14}
+.gallery{
+display:grid;
+grid-template-columns:repeat(2,minmax(0,1fr));
+gap:14px;
+width:100%;
+max-width:650px;
+margin-top:30px;
+}
+.photo{
+min-height:190px;
+border:1px solid #a77a58;
+border-radius:12px;
+overflow:hidden;
+background:linear-gradient(145deg,#64243b,#24111c);
+display:flex;
+align-items:center;
+justify-content:center;
+position:relative;
+}
+.photo img{
+width:100%;
+height:100%;
+position:absolute;
+inset:0;
+object-fit:cover;
+}
+.photo span{
+color:var(--gold);
+font-size:14px;
+position:relative;
+z-index:1;
+text-shadow:0 2px 5px black;
+}
+#surprise{background:radial-gradient(#4b1930,#180b12)}
+.gifts{
+display:grid;
+grid-template-columns:repeat(3,1fr);
+gap:12px;
+max-width:500px;
+width:100%;
+margin-top:35px;
+}
+.gift{
+background:#3d1928;
+border:1px solid var(--gold);
+border-radius:14px;
+padding:25px 5px;
+font-size:35px;
+transition:.3s;
+}
+.gift:active{transform:scale(.9)}
+#giftMessage{
+margin-top:30px;
+color:var(--gold);
+font-size:20px;
+font-style:italic;
+}
+#letter{
+background:linear-gradient(140deg,#3b1728,#180b12);
+}
+.letter{
+max-width:560px;
+padding:30px 23px;
+border:1px solid #b99166;
+background:#f4e5d2;
+color:#54283a;
+border-radius:5px;
+box-shadow:0 10px 50px #0008;
+line-height:2;
+}
+.letter p{color:#54283a}
+.signature{color:#8b4050;font-style:italic;margin-top:25px}
+footer{
+padding:30px;
+text-align:center;
+color:var(--gold);
+font-size:12px;
+letter-spacing:2px;
+}
+.music{
+position:fixed;
+bottom:18px;
+right:18px;
+z-index:20;
+border:1px solid var(--gold);
+border-radius:50%;
+background:#3b1728;
+color:white;
+width:48px;
+height:48px;
+font-size:20px;
+}
+.small{font-size:12px;color:#c7a7a2;margin-top:15px}
+</style>
+</head>
+
+<body>
+
+<!-- OPENING -->
+<section id="opening">
+<div class="rose">🌹</div>
+<div class="eyebrow">A SPECIAL SURPRISE FOR YOU</div>
+<h1>My Dearest Love</h1>
+<p>Some people make life beautiful just by being in it. You are that person in my life.</p>
+<button class="gold-btn" onclick="enter()">OPEN MY HEART ♥</button>
+<div class="small">MADE WITH LOVE, JUST FOR YOU</div>
+</section>
+
+<!-- QUESTION -->
+<section id="question">
+<div class="eyebrow">JUST ONE LITTLE QUESTION</div>
+<div class="heart">♥</div>
+<h2>Will you stay in my life forever?</h2>
+<p>Because every tomorrow feels more beautiful when I imagine you in it.</p>
+<div class="buttons">
+<button class="gold-btn" onclick="sayYes()">YES, FOREVER ❤️</button>
+<button class="gold-btn" id="noBtn" onclick="sayNo()">NO 🙈</button>
+</div>
+<p id="answer" style="margin-top:25px;color:var(--gold)"></p>
+</section>
+
+<!-- STORY -->
+<section id="story">
+<div class="eyebrow">OUR LITTLE UNIVERSE</div>
+<h2>Our Beautiful Story</h2>
+<p>Every love story has its own magic. Here are a few chapters of ours.</p>
+
+<div class="timeline">
+<div>
+<h3>♡ The Beginning</h3>
+<p>The day you entered my life, something changed in the most beautiful way.</p>
+</div>
+<div>
+<h3>♡ The Memories</h3>
+<p>Every conversation, every smile and every little moment became precious.</p>
+</div>
+<div>
+<h3>♡ Today & Tomorrow</h3>
+<p>I don't need a perfect story. I just want to keep writing ours with you.</p>
+</div>
+</div>
+</section>
+
+<!-- PHOTO GALLERY -->
+<section id="gallery">
+<div class="eyebrow">MOMENTS WE KEEP</div>
+<h2>Our Memories</h2>
+<p>Every picture holds a little piece of happiness.</p>
+
+<div class="gallery">
+<div class="photo">
+<span>Our first memory ♡</span>
+</div>
+<div class="photo">
+<span>Your beautiful smile ♡</span>
+</div>
+<div class="photo">
+<span>Our special moments ♡</span>
+</div>
+<div class="photo">
+<span>Forever together ♡</span>
+</div>
+</div>
+<p class="small">Replace these four boxes with your own photographs.</p>
+</section>
+
+<!-- GIFTS -->
+<section id="surprise">
+<div class="eyebrow">A LITTLE MAGIC FOR YOU</div>
+<h2>Three Little Surprises</h2>
+<p>Choose a gift. Each one has something special waiting for you.</p>
+
+<div class="gifts">
+<button class="gift" onclick="openGift(0)">🎁</button>
+<button class="gift" onclick="openGift(1)">🎀</button>
+<button class="gift" onclick="openGift(2)">💝</button>
+</div>
+<div id="giftMessage">Choose your first surprise ❤️</div>
+</section>
+
+<!-- LETTER -->
+<section id="letter">
+<div class="eyebrow">FROM MY HEART TO YOURS</div>
+<h2>A Letter For You</h2>
+
+<div class="letter">
+<p>My love,</p>
+<br>
+<p>
+I may not always find the perfect words to express what you mean to me.
+But I hope you always remember that you are someone incredibly special in my life.
+</p>
+<br>
+<p>
+Your smile makes my difficult days easier.
+Your presence makes ordinary moments unforgettable.
+And having you in my life is something I will always be grateful for.
+</p>
+<br>
+<p>
+No matter how many chapters life writes, I hope we keep creating beautiful memories together.
+</p>
+<div class="signature">
+With all my love,<br>
+Forever yours ❤️
+</div>
+</div>
+</section>
+
+<footer>
+MADE WITH LOVE • FOREVER YOURS ♥
+</footer>
+
+<button class="music" onclick="toggleMusic()" id="musicBtn">♫</button>
+
+<!-- Add your own music file named music.mp3 -->
+<audio id="music" loop>
+<source src="music.mp3" type="audio/mpeg">
+</audio>
+
+<script>
+function enter(){
+document.getElementById("question").scrollIntoView({behavior:"smooth"});
+}
+
+function sayYes(){
+document.getElementById("answer").textContent=
+"I promise to make every chapter beautiful with you. ❤️";
+}
+
+function sayNo(){
+const btn=document.getElementById("noBtn");
+btn.textContent="ARE YOU SURE? 🥺";
+document.getElementById("answer").textContent=
+"Give me one more chance to make you smile! ❤️";
+}
+
+const messages=[
+"You are my favourite person in this entire world. ❤️",
+"Your smile is my favourite beautiful thing. 🌹",
+"If I had to choose again, I would still choose you. 💍"
+];
+
+function openGift(i){
+document.getElementById("giftMessage").textContent=messages[i];
+}
+
+let playing=false;
+
+async function toggleMusic(){
+const audio=document.getElementById("music");
+const btn=document.getElementById("musicBtn");
+
+if(playing){
+audio.pause();
+playing=false;
+btn.textContent="♫";
+}else{
+try{
+await audio.play();
+playing=true;
+btn.textContent="Ⅱ";
+}catch(e){
+btn.textContent="♫";
+alert("Add music.mp3 to your GitHub repository first.");
+}
+}
+}
+</script>
+
+</body>
+</html>
